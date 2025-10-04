@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NASA Farm Navigator: Climate Challenge</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="startScreen">
+        <h1>🌾 NASA Farm Navigator</h1>
+        <p>Simulate your own sustainable farm using NASA climate insights!</p>
+
+        <label>Enter Your Name:</label>
+        <input type="text" id="playerName" placeholder="e.g., Ram"><br>
+
+        <label>Enter Location:</label>
+        <input type="text" id="location" placeholder="e.g., Tirunelveli"><br>
+
+        <label>Select Crop:</label>
+        <select id="cropChoice">
+            <option value="Rice">Rice</option>
+            <option value="Wheat">Wheat</option>
+            <option value="Maize">Maize</option>
+        </select><br>
+
+        <button id="startBtn">Start Simulation</button>
+    </div>
+
+    <div id="gameScreen" class="hidden">
+        <h2 id="welcomeMsg"></h2>
+
+        <div class="controls">
+            <button id="waterBtn">💧 Water</button>
+            <button id="fertilizeBtn">🌿 Fertilize</button>
+            <button id="harvestBtn">🌾 Harvest</button>
+        </div>
+
+        <canvas id="farmCanvas" width="700" height="400"></canvas>
+
+        <div class="status">
+            <p>Day: <span id="dayNum">1</span></p>
+            <p>Temperature: <span id="tempVal"></span>°C</p>
+            <p>Rainfall: <span id="rainVal"></span> mm</p>
+            <p>Soil Moisture: <span id="soilVal"></span>%</p>
+            <p id="feedback"></p>
+            <p id="score"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

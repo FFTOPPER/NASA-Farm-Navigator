@@ -1,0 +1,21 @@
+{
+  "days": [
+    {"date": "2023-09-01", "temperature": 32, "rainfall": 5, "soil_moisture": 40},
+    {"date": "2023-09-02", "temperature": 33, "rainfall": 0, "soil_moisture": 35},
+    {"date": "2023-09-03", "temperature": 31, "rainfall": 12, "soil_moisture": 50},
+    {"date": "2023-09-04", "temperature": 30, "rainfall": 2, "soil_moisture": 45},
+    {"date": "2023-09-05", "temperature": 29, "rainfall": 0, "soil_moisture": 38},
+    {"date": "2023-09-06", "temperature": 31, "rainfall": 8, "soil_moisture": 50},
+    {"date": "2023-09-07", "temperature": 32, "rainfall": 3, "soil_moisture": 42}
+  ],
+  "crops": [
+   {"name": "Rice", "ideal_temp": [25, 35], "ideal_soil_moisture": [50, 80]},
+    {"name": "Wheat", "ideal_temp": [15, 30], "ideal_soil_moisture": [30, 60]},
+    {"name": "Maize", "ideal_temp": [20, 32], "ideal_soil_moisture": [40, 70]},
+    {"name": "Soybean", "ideal_temp": [18, 32], "ideal_soil_moisture": [35, 65]},
+    {"name": "Barley", "ideal_temp": [12, 28], "ideal_soil_moisture": [25, 55]},
+    {"name": "Tomato", "ideal_temp": [20, 30], "ideal_soil_moisture": [40, 60]},
+    {"name": "Potato", "ideal_temp": [16, 25], "ideal_soil_moisture": [30, 55]},
+    {"name": "Cotton", "ideal_temp": [25, 35], "ideal_soil_moisture": [40, 70]}
+  ]
+}
